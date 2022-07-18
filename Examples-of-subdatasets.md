@@ -1,8 +1,8 @@
 Since vapour > 0.8.5 we can get sensible subdataset names from a source like
 
 ```R
-x <- "WCS:https://elevation.nationalmap.gov/arcgis/services/3DEPElevation/ImageServer/WCSServer?r                                                                  equest=GetCapabilities"
-
+x <- "WCS:https://elevation.nationalmap.gov/arcgis/services/3DEPElevation/ImageServer/WCSServer?request=GetCapabilities"
+                                                          
 vapour::vapour_sds_names(x)
 
  [1] "WCS:https://elevation.nationalmap.gov:443/arcgis/services/3DEPElevation/ImageServer/WCSServer?version=2.0.1&coverage=DEP3Elevation"                               
