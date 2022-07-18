@@ -19,5 +19,13 @@ vapour::vapour_sds_names(x)
 [12] "WCS:https://elevation.nationalmap.gov:443/arcgis/services/3DEPElevation/ImageServer/WCSServer?version=2.0.1&coverage=DEP3Elevation_Contour%20Smoothed%2025" 
 ```
 
-
 Please note that these aren't guaranteed to work, for example 7 above failed at time of writing, but the other examples were ok. 
+
+
+
+![image](https://user-images.githubusercontent.com/4107631/179445513-44c1f0c2-21c8-43fd-83c0-f44c5a669221.png)
+
+
+![image](https://user-images.githubusercontent.com/4107631/179445538-91d80e8c-207b-4330-b469-373987eef6a9.png)
+
+
